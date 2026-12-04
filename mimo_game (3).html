@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0e">
+<meta name="description" content="MIMO GAME - اكتشف ألعاب Android والتطبيقات وأدوات الإنترنت.">
+<title>MIMO GAME | ألعاب وتطبيقات Android</title>
+<style>
+:root{--bg:#09090c;--panel:#141419;--panel2:#1b1b22;--red:#ed202b;--red2:#ff4651;--text:#f5f5f7;--muted:#a6a6b0;--line:#292930}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b0b0eeF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:25px;font-weight:900;letter-spacing:.5px}.logo span{color:var(--red)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:14px;color:#ddd}nav a:hover{color:var(--red2)}
+.menu-btn{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px}
+.hero{padding:70px 0 55px;background:radial-gradient(ellipse at 80% 15%,#6e111a55,transparent 42%),linear-gradient(135deg,#151015,#09090c 65%)}
+.hero-box{border:1px solid #4a2025;border-radius:22px;padding:clamp(25px,5vw,55px);background:linear-gradient(110deg,#171116dd,#111116ee)}
+.eyebrow{color:#ff6570;font-size:13px;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.12;margin:12px 0}
+h1 span{color:var(--red)}.hero p{max-width:650px;color:#c4c2ca;margin:15px 0 25px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:11px 19px;font-weight:bold;background:var(--red);color:white;cursor:pointer}
+.btn:hover{background:var(--red2)}.btn.secondary{background:#25252d;border:1px solid #444}
+section{padding:45px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:20px}
+.section-head h2{margin:0;font-size:25px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.search-row{display:flex;gap:10px;margin:22px 0 0;max-width:620px}
+.search-row input{flex:1;min-width:0;background:#111116;border:1px solid #373740;border-radius:10px;padding:13px;color:white;font-size:15px;outline:none}
+.search-row input:focus{border-color:var(--red)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 25px}
+.filter{background:#18181f;color:#ddd;border:1px solid #303039;border-radius:30px;padding:8px 15px;cursor:pointer}
+.filter.active,.filter:hover{background:var(--red);border-color:var(--red);color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#873039}
+.thumb{height:145px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#67202a,#241217 60%,#17171c);font-size:48px}
+.card-body{padding:16px}.tag{font-size:11px;color:#ff7b83;background:#3a171c;border-radius:20px;padding:4px 9px}
+.card h3{font-size:18px;margin:10px 0 5px}.card p{font-size:13px;color:var(--muted);min-height:44px;margin:0 0 14px}
+.card .btn{font-size:13px;padding:8px 13px}
+.empty{display:none;color:var(--muted);padding:20px;text-align:center}
+.note{border:1px solid #38252a;background:#171115;border-radius:14px;padding:17px;color:#d5cbd0;font-size:13px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+footer .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px}nav a{font-size:12px}}
+@media(max-width:520px){.nav{min-height:62px}nav{display:none;position:absolute;top:62px;right:4%;left:4%;padding:15px;background:#15151b;border:1px solid var(--line);border-radius:12px;flex-direction:column}.menu-btn{display:block}.grid{grid-template-columns:1fr 1fr;gap:10px}.thumb{height:105px;font-size:38px}.card-body{padding:12px}.card h3{font-size:15px}.card p{font-size:12px;min-height:62px}.hero{padding:38px 0}.section-head h2{font-size:21px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#home">MIMO <span>GAME</span></a>
+  <button class="menu-btn" onclick="document.querySelector('nav').classList.toggle('show');document.querySelector('nav').style.display=document.querySelector('nav').classList.contains('show')?'flex':'none'">القائمة ☰</button>
+  <nav>
+   <a href="#home">الرئيسية</a><a href="#games">الألعاب</a><a href="#internet">الإنترنت</a><a href="#apps">التطبيقات</a>
+  </nav>
+ </div>
+</header>
+<main>
+ <section class="hero" id="home"><div class="wrap"><div class="hero-box">
+  <div class="eyebrow">YOUR ANDROID HUB</div>
+  <h1>عالمك يبدأ من <span>MIMO GAME</span></h1>
+  <p>اكتشف ألعاب Android وتطبيقات مفيدة وأدوات إنترنت في مكان واحد. تصفّح، اقرأ التفاصيل، وانتقل إلى مصدر التحميل الرسمي.</p>
+  <a class="btn" href="#games">اكتشف الألعاب</a>
+  <a class="btn secondary" href="#apps">تصفّح التطبيقات</a>
+ </div></div></section>
+
+ <section class="wrap" id="discover">
+  <div class="section-head"><div><h2>اكتشف المحتوى</h2><p>ابحث عن لعبة أو تطبيق بالاسم</p></div></div>
+  <div class="search-row"><input id="search" type="search" placeholder="مثلاً: سباق، متصفح، تصوير..." aria-label="ابحث في الموقع"></div>
+  <div class="filters">
+   <button class="filter active" data-filter="all">الكل</button>
+   <button class="filter" data-filter="games">الألعاب</button>
+   <button class="filter" data-filter="internet">الإنترنت</button>
+   <button class="filter" data-filter="apps">التطبيقات</button>
+  </div>
+ </section>
+
+ <section class="wrap" id="games">
+  <div class="section-head"><div><h2>🎮 قسم الألعاب</h2><p>ألعاب Android مقترحة</p></div></div>
+  <div class="grid">
+   <article class="card" data-category="games"><div class="thumb">🏎️</div><div class="card-body"><span class="tag">سباق سيارات</span><h3>Asphalt Legends</h3><p>سباقات سريعة وسيارات رياضية ومنافسات.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Asphalt%20Legends&c=apps">عرض على Google Play</a></div></article>
+   <article class="card" data-category="games"><div class="thumb">🚗</div><div class="card-body"><span class="tag">قيادة واقعية</span><h3>CarX Street</h3><p>قيادة واستكشاف وسباقات في عالم مفتوح.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=CarX%20Street&c=apps">عرض على Google Play</a></div></article>
+   <article class="card" data-category="games"><div class="thumb">⚽</div><div class="card-body"><span class="tag">رياضة</span><h3>eFootball</h3><p>لعبة كرة قدم ومباريات مع لاعبين آخرين.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=eFootball&c=apps">عرض على Google Play</a></div></article>
+  </div>
+ </section>
+
+ <section class="wrap" id="internet">
+  <div class="section-head"><div><h2>🌐 قسم الإنترنت</h2><p>أدوات ومتصفحات للوصول إلى الويب</p></div></div>
+  <div class="grid">
+   <article class="card" data-category="internet"><div class="thumb">🌍</div><div class="card-body"><span class="tag">متصفح</span><h3>Google Chrome</h3><p>متصفح للبحث وفتح المواقع ومزامنة البيانات.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.android.chrome">عرض على Google Play</a></div></article>
+   <article class="card" data-category="internet"><div class="thumb">🦊</div><div class="card-body"><span class="tag">متصفح</span><h3>Firefox</h3><p>متصفح ويب مع خيارات خصوصية وتخصيص.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=org.mozilla.firefox">عرض على Google Play</a></div></article>
+   <article class="card" data-category="internet"><div class="thumb">📡</div><div class="card-body"><span class="tag">أداة ويب</span><h3>اختبار سرعة الإنترنت</h3><p>افحص سرعة اتصالك من موقع الخدمة.</p><a class="btn" target="_blank" rel="noopener" href="https://www.speedtest.net/">افتح الموقع</a></div></article>
+  </div>
+ </section>
+
+ <section class="wrap" id="apps">
+  <div class="section-head"><div><h2>📱 قسم التطبيقات</h2><p>تطبيقات مفيدة لهاتفك</p></div></div>
+  <div class="grid">
+   <article class="card" data-category="apps"><div class="thumb">🖼️</div><div class="card-body"><span class="tag">صور وتعديل</span><h3>Snapseed</h3><p>أدوات لتحرير الصور وضبط الألوان والتفاصيل.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.niksoftware.snapseed">عرض على Google Play</a></div></article>
+   <article class="card" data-category="apps"><div class="thumb">🎵</div><div class="card-body"><span class="tag">موسيقى</span><h3>Spotify</h3><p>استمع إلى الموسيقى والبودكاست.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.spotify.music">عرض على Google Play</a></div></article>
+   <article class="card" data-category="apps"><div class="thumb">🗺️</div><div class="card-body"><span class="tag">خرائط</span><h3>Google Maps</h3><p>خرائط وملاحة واكتشاف الأماكن.</p><a class="btn" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.google.android.apps.maps">عرض على Google Play</a></div></article>
+  </div>
+ </section>
+ <section class="wrap"><div class="note"><strong>ملاحظة:</strong> MIMO GAME دليل لاكتشاف الألعاب والتطبيقات. أزرار التحميل تنقلك إلى Google Play أو الموقع الرسمي؛ لا نرفع ملفات APK غير موثوقة. تحقّق من توافق التطبيق مع جهازك وبلدك قبل التثبيت.</div></section>
+</main>
+<footer><div class="wrap foot"><span><strong>MIMO <span style="color:#ed202b">GAME</span></strong> — عالم الألعاب والتطبيقات</span><span>© 2026 MIMO GAME</span></div></footer>
+<script>
+const search=document.getElementById('search');
+const filters=[...document.querySelectorAll('.filter')];
+const cards=[...document.querySelectorAll('.card')];
+let active='all';
+function update(){const q=search.value.trim().toLowerCase();cards.forEach(card=>{const matchCat=active==='all'||card.dataset.category===active;const matchText=card.innerText.toLowerCase().includes(q);card.style.display=matchCat&&matchText?'':'none';});}
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>b.classList.remove('active'));btn.classList.add('active');active=btn.dataset.filter;update();}));
+search.addEventListener('input',update);
+</script>
+</body></html>
